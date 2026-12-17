@@ -1,6 +1,6 @@
 # Statistical Analysis of Health, Education, and Development (2022)
 
-Dự án này thực hiện phân tích thống kê kinh tế lượng cơ bản cho **Assessment 1** thuộc course **ECON1313/1327: Basic Econometrics (S3-2025)** tại RMIT University Vietnam. Nghiên cứu tập trung đánh giá mối quan hệ giữa chi tiêu chính phủ cho y tế, giáo dục với hiệu quả kinh tế và phát triển con người.
+Dự án thực hiện phân tích thống kê kinh tế lượng cơ bản cho **Assessment 1** thuộc course **ECON1313/1327: Basic Econometrics (S3-2025)** tại RMIT University Vietnam. Nghiên cứu tập trung đánh giá mối quan hệ giữa chi tiêu chính phủ cho y tế, giáo dục với hiệu quả kinh tế và phát triển con người.
 
 ## 📌 Tổng quan dự án
 
@@ -86,5 +86,4 @@ install.packages(c("tidyverse", "ggplot2", "scales", "gridExtra", "writexl", "rs
 
 - Báo cáo cuối cùng phải nộp dưới định dạng **Word (.docx)** kèm theo file mã nguồn **R (.R)** để đối chiếu khả năng tái lập kết quả.
 - Giới hạn từ: **1200 words ($\pm 10\%$)**, font **Times New Roman 12 pt**, được trích dẫn theo chuẩn **RMIT Harvard**.
-- **Không dùng ảnh chụp màn hình (screenshot)** cho bảng biểu hoặc đồ thị từ RStudio; sử dụng chức năng Export/Copy to Clipboard cho đồ thị và lập bảng trực tiếp trong Word.
-- Cần ghi rõ **AI Acknowledgment** theo quy định của môn học nếu có sử dụng AI hỗ trợ cú pháp/debug R.
+- **AI Acknowledgment**: có sử dụng AI hỗ trợ cú pháp và debug R.
